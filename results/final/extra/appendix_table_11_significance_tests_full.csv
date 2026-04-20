@@ -1,0 +1,5 @@
+metric_name,model_a,model_b,paired_instances,nonzero_pairs,mean_delta_a_minus_b,median_delta_a_minus_b,wilcoxon_statistic,p_value,performed,notes
+ndcg_at_10,tfidf,popularity,258,131,0.0898874534883721,0.0,1824.5,9.469593375947296e-09,True,Wilcoxon signed-rank test on per-instance nDCG@10.
+ndcg_at_10,dense_semantic,tfidf,258,109,0.0003754379844961,0.0,2887.5,0.7394619265525532,True,Wilcoxon signed-rank test on per-instance nDCG@10.
+ndcg_at_10,hybrid_citation_reranker,dense_semantic,258,96,0.0325340348837209,0.0,975.0,7.637463579913782e-07,True,Wilcoxon signed-rank test on per-instance nDCG@10.
+ndcg_at_10,hybrid_citation_reranker,tfidf,258,122,0.032909472868217,0.0,2655.5,0.0051050796972649,True,Wilcoxon signed-rank test on per-instance nDCG@10.

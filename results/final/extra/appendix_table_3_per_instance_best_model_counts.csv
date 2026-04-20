@@ -1,0 +1,32 @@
+metric_name,best_model_label,instance_count
+ndcg_at_10,Tie: Dense Semantic / Hybrid Citation-Aware / Popularity / TF-IDF,101
+ndcg_at_10,TF-IDF,46
+ndcg_at_10,Hybrid Citation-Aware,42
+ndcg_at_10,Popularity,29
+ndcg_at_10,Dense Semantic,22
+ndcg_at_10,Tie: Dense Semantic / Hybrid Citation-Aware,8
+ndcg_at_10,Tie: Dense Semantic / Hybrid Citation-Aware / TF-IDF,7
+ndcg_at_10,Tie: Hybrid Citation-Aware / TF-IDF,2
+ndcg_at_10,Tie: Dense Semantic / TF-IDF,1
+mrr,Popularity,64
+mrr,TF-IDF,64
+mrr,Hybrid Citation-Aware,41
+mrr,Dense Semantic,37
+mrr,Tie: Dense Semantic / Hybrid Citation-Aware,24
+mrr,Tie: Dense Semantic / Hybrid Citation-Aware / TF-IDF,12
+mrr,Tie: Hybrid Citation-Aware / TF-IDF,8
+mrr,Tie: Dense Semantic / Popularity,4
+mrr,Tie: Dense Semantic / TF-IDF,2
+mrr,Tie: Hybrid Citation-Aware / Popularity,2
+recall_at_10,Tie: Dense Semantic / Hybrid Citation-Aware / Popularity / TF-IDF,108
+recall_at_10,TF-IDF,32
+recall_at_10,Popularity,26
+recall_at_10,Tie: Dense Semantic / Hybrid Citation-Aware,25
+recall_at_10,Tie: Dense Semantic / Hybrid Citation-Aware / TF-IDF,23
+recall_at_10,Hybrid Citation-Aware,21
+recall_at_10,Tie: Hybrid Citation-Aware / TF-IDF,9
+recall_at_10,Dense Semantic,5
+recall_at_10,Tie: Hybrid Citation-Aware / Popularity,4
+recall_at_10,Tie: Dense Semantic / TF-IDF,2
+recall_at_10,Tie: Dense Semantic / Hybrid Citation-Aware / Popularity,2
+recall_at_10,Tie: Popularity / TF-IDF,1

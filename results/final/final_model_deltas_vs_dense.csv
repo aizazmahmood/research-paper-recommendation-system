@@ -1,0 +1,4 @@
+base_model_key,base_model_name,comparison_model_key,comparison_model_name,delta_precision_at_5,delta_precision_at_10,delta_recall_at_5,delta_recall_at_10,delta_ndcg_at_5,delta_ndcg_at_10,delta_mrr
+dense_semantic,Dense Semantic,popularity,Popularity,-0.055813999999999996,-0.046124,-0.062544,-0.08902399999999999,-0.08755199999999999,-0.090263,-0.134531
+dense_semantic,Dense Semantic,tfidf,TF-IDF,0.0023260000000000086,-0.006200999999999998,0.003032999999999994,-0.006267999999999996,0.004396999999999998,-0.00037600000000000133,0.008240999999999998
+dense_semantic,Dense Semantic,hybrid_citation_reranker,Hybrid Citation-Aware,0.025581000000000007,0.012402999999999997,0.04394799999999999,0.040049,0.036442,0.032533999999999993,0.03875999999999999

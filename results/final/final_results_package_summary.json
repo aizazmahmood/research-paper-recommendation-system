@@ -1,0 +1,204 @@
+{
+  "frozen_instance_count": 258,
+  "hybrid_rerank_depth": 100,
+  "model_names": [
+    "Popularity",
+    "TF-IDF",
+    "Dense Semantic",
+    "Hybrid Citation-Aware"
+  ],
+  "aggregate_metrics": {
+    "popularity": {
+      "precision_at_5": 0.020155,
+      "precision_at_10": 0.022868,
+      "recall_at_5": 0.025218,
+      "recall_at_10": 0.055452,
+      "ndcg_at_5": 0.019877,
+      "ndcg_at_10": 0.032887,
+      "mrr": 0.062468
+    },
+    "tfidf": {
+      "precision_at_5": 0.078295,
+      "precision_at_10": 0.062791,
+      "recall_at_5": 0.090795,
+      "recall_at_10": 0.138208,
+      "ndcg_at_5": 0.111826,
+      "ndcg_at_10": 0.122774,
+      "mrr": 0.20524
+    },
+    "dense_semantic": {
+      "precision_at_5": 0.075969,
+      "precision_at_10": 0.068992,
+      "recall_at_5": 0.087762,
+      "recall_at_10": 0.144476,
+      "ndcg_at_5": 0.107429,
+      "ndcg_at_10": 0.12315,
+      "mrr": 0.196999
+    },
+    "hybrid_citation_reranker": {
+      "precision_at_5": 0.10155,
+      "precision_at_10": 0.081395,
+      "recall_at_5": 0.13171,
+      "recall_at_10": 0.184525,
+      "ndcg_at_5": 0.143871,
+      "ndcg_at_10": 0.155684,
+      "mrr": 0.235759
+    }
+  },
+  "deltas": {
+    "vs_popularity": [
+      {
+        "base_model_key": "popularity",
+        "base_model_name": "Popularity",
+        "comparison_model_key": "tfidf",
+        "comparison_model_name": "TF-IDF",
+        "delta_precision_at_5": 0.058140000000000004,
+        "delta_precision_at_10": 0.039923,
+        "delta_recall_at_5": 0.065577,
+        "delta_recall_at_10": 0.082756,
+        "delta_ndcg_at_5": 0.091949,
+        "delta_ndcg_at_10": 0.089887,
+        "delta_mrr": 0.142772
+      },
+      {
+        "base_model_key": "popularity",
+        "base_model_name": "Popularity",
+        "comparison_model_key": "dense_semantic",
+        "comparison_model_name": "Dense Semantic",
+        "delta_precision_at_5": 0.055813999999999996,
+        "delta_precision_at_10": 0.046124,
+        "delta_recall_at_5": 0.062544,
+        "delta_recall_at_10": 0.08902399999999999,
+        "delta_ndcg_at_5": 0.08755199999999999,
+        "delta_ndcg_at_10": 0.090263,
+        "delta_mrr": 0.134531
+      },
+      {
+        "base_model_key": "popularity",
+        "base_model_name": "Popularity",
+        "comparison_model_key": "hybrid_citation_reranker",
+        "comparison_model_name": "Hybrid Citation-Aware",
+        "delta_precision_at_5": 0.081395,
+        "delta_precision_at_10": 0.058526999999999996,
+        "delta_recall_at_5": 0.10649199999999999,
+        "delta_recall_at_10": 0.129073,
+        "delta_ndcg_at_5": 0.123994,
+        "delta_ndcg_at_10": 0.12279699999999999,
+        "delta_mrr": 0.173291
+      }
+    ],
+    "vs_tfidf": [
+      {
+        "base_model_key": "tfidf",
+        "base_model_name": "TF-IDF",
+        "comparison_model_key": "popularity",
+        "comparison_model_name": "Popularity",
+        "delta_precision_at_5": -0.058140000000000004,
+        "delta_precision_at_10": -0.039923,
+        "delta_recall_at_5": -0.065577,
+        "delta_recall_at_10": -0.082756,
+        "delta_ndcg_at_5": -0.091949,
+        "delta_ndcg_at_10": -0.089887,
+        "delta_mrr": -0.142772
+      },
+      {
+        "base_model_key": "tfidf",
+        "base_model_name": "TF-IDF",
+        "comparison_model_key": "dense_semantic",
+        "comparison_model_name": "Dense Semantic",
+        "delta_precision_at_5": -0.0023260000000000086,
+        "delta_precision_at_10": 0.006200999999999998,
+        "delta_recall_at_5": -0.003032999999999994,
+        "delta_recall_at_10": 0.006267999999999996,
+        "delta_ndcg_at_5": -0.004396999999999998,
+        "delta_ndcg_at_10": 0.00037600000000000133,
+        "delta_mrr": -0.008240999999999998
+      },
+      {
+        "base_model_key": "tfidf",
+        "base_model_name": "TF-IDF",
+        "comparison_model_key": "hybrid_citation_reranker",
+        "comparison_model_name": "Hybrid Citation-Aware",
+        "delta_precision_at_5": 0.023254999999999998,
+        "delta_precision_at_10": 0.018603999999999996,
+        "delta_recall_at_5": 0.04091499999999999,
+        "delta_recall_at_10": 0.046317,
+        "delta_ndcg_at_5": 0.032045000000000004,
+        "delta_ndcg_at_10": 0.032909999999999995,
+        "delta_mrr": 0.03051899999999999
+      }
+    ],
+    "vs_dense": [
+      {
+        "base_model_key": "dense_semantic",
+        "base_model_name": "Dense Semantic",
+        "comparison_model_key": "popularity",
+        "comparison_model_name": "Popularity",
+        "delta_precision_at_5": -0.055813999999999996,
+        "delta_precision_at_10": -0.046124,
+        "delta_recall_at_5": -0.062544,
+        "delta_recall_at_10": -0.08902399999999999,
+        "delta_ndcg_at_5": -0.08755199999999999,
+        "delta_ndcg_at_10": -0.090263,
+        "delta_mrr": -0.134531
+      },
+      {
+        "base_model_key": "dense_semantic",
+        "base_model_name": "Dense Semantic",
+        "comparison_model_key": "tfidf",
+        "comparison_model_name": "TF-IDF",
+        "delta_precision_at_5": 0.0023260000000000086,
+        "delta_precision_at_10": -0.006200999999999998,
+        "delta_recall_at_5": 0.003032999999999994,
+        "delta_recall_at_10": -0.006267999999999996,
+        "delta_ndcg_at_5": 0.004396999999999998,
+        "delta_ndcg_at_10": -0.00037600000000000133,
+        "delta_mrr": 0.008240999999999998
+      },
+      {
+        "base_model_key": "dense_semantic",
+        "base_model_name": "Dense Semantic",
+        "comparison_model_key": "hybrid_citation_reranker",
+        "comparison_model_name": "Hybrid Citation-Aware",
+        "delta_precision_at_5": 0.025581000000000007,
+        "delta_precision_at_10": 0.012402999999999997,
+        "delta_recall_at_5": 0.04394799999999999,
+        "delta_recall_at_10": 0.040049,
+        "delta_ndcg_at_5": 0.036442,
+        "delta_ndcg_at_10": 0.032533999999999993,
+        "delta_mrr": 0.03875999999999999
+      }
+    ]
+  },
+  "artifact_paths_used": {
+    "popularity": {
+      "summary_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_popularity_baseline_v1_summary.json",
+      "instance_metrics_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_popularity_baseline_v1_instance_metrics.csv"
+    },
+    "tfidf": {
+      "summary_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_tfidf_baseline_v1_summary.json",
+      "instance_metrics_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_tfidf_baseline_v1_instance_metrics.csv"
+    },
+    "dense_semantic": {
+      "summary_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_dense_baseline_v1_summary.json",
+      "instance_metrics_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_dense_baseline_v1_instance_metrics.csv"
+    },
+    "hybrid_citation_reranker": {
+      "summary_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_hybrid_reranker_v1_summary.json",
+      "instance_metrics_path": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\tables\\openalex_hybrid_reranker_v1_instance_metrics.csv"
+    }
+  },
+  "generated_artifacts": {
+    "final_model_metrics_csv": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_metrics.csv",
+    "final_model_metrics_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_metrics.md",
+    "final_model_metrics_rounded_csv": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_metrics_rounded.csv",
+    "final_model_deltas_vs_popularity_csv": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_deltas_vs_popularity.csv",
+    "final_model_deltas_vs_tfidf_csv": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_deltas_vs_tfidf.csv",
+    "final_model_deltas_vs_dense_csv": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_model_deltas_vs_dense.csv",
+    "final_findings_summary_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_findings_summary.md",
+    "final_limitations_summary_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\final_limitations_summary.md",
+    "evaluation_protocol_summary_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\evaluation_protocol_summary.md",
+    "chapter4_results_outline_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\chapter4_results_outline.md",
+    "chapter5_discussion_outline_md": "D:\\Work\\AI and App Research Project\\Talha\\Project\\recommender-system\\results\\final\\chapter5_discussion_outline.md"
+  }
+}

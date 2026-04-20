@@ -1,0 +1,13 @@
+metric_name,model_a,model_b,model_a_wins,model_b_wins,ties,mean_delta_a_minus_b,median_delta_a_minus_b
+ndcg_at_10,popularity,tfidf,40,91,127,-0.0898874534883721,0.0
+ndcg_at_10,popularity,dense_semantic,38,84,136,-0.09026289147286823,0.0
+ndcg_at_10,popularity,hybrid_citation_reranker,34,102,122,-0.12279692635658915,0.0
+ndcg_at_10,tfidf,dense_semantic,59,50,149,-0.00037543798449612373,0.0
+ndcg_at_10,tfidf,hybrid_citation_reranker,49,73,136,-0.032909472868217056,0.0
+ndcg_at_10,dense_semantic,hybrid_citation_reranker,31,65,162,-0.03253403488372093,0.0
+mrr,popularity,tfidf,88,169,1,-0.1427719418604651,-0.0175085
+mrr,popularity,dense_semantic,87,166,5,-0.134531007751938,-0.023557500000000002
+mrr,popularity,hybrid_citation_reranker,84,171,3,-0.1732911899224806,-0.026818
+mrr,tfidf,dense_semantic,101,141,16,0.008240934108527134,-0.001044
+mrr,tfidf,hybrid_citation_reranker,85,152,21,-0.030519248062015503,-0.0041955000000000004
+mrr,dense_semantic,hybrid_citation_reranker,94,83,81,-0.03876018217054263,0.0

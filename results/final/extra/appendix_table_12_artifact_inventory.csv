@@ -1,0 +1,51 @@
+artifact_type,path,purpose
+baseline_summary,results/tables/openalex_dense_baseline_v1_summary.json,Dense semantic baseline aggregate evaluation summary.
+baseline_summary,results/tables/openalex_hybrid_reranker_v1_summary.json,Hybrid citation-aware reranker aggregate evaluation summary.
+baseline_summary,results/tables/openalex_popularity_baseline_v1_summary.json,Popularity baseline aggregate evaluation summary.
+baseline_summary,results/tables/openalex_tfidf_baseline_v1_summary.json,TF-IDF baseline aggregate evaluation summary.
+diagnostic,results/tables/openalex_hybrid_reranker_v1_feature_diagnostics.csv,Core hybrid reranker diagnostic summary.
+figure,results/figures/extra/figure_10_per_instance_ndcg5_distribution.png,Adds shallow-rank evidence alongside the main nDCG@10 comparison.
+figure,results/figures/extra/figure_11_metric_cdf_ndcg10.png,Shows robustness of model ordering across the full instance set.
+figure,results/figures/extra/figure_12_metric_cdf_mrr.png,Supports comparison of reciprocal-rank behaviour beyond means.
+figure,results/figures/extra/figure_13_metric_cdf_recall10.png,Helps show how often each model achieves stronger relevant-item coverage.
+figure,results/figures/extra/figure_14_pairwise_win_tie_loss_ndcg10.png,Supports fair pairwise comparison and robustness discussion.
+figure,results/figures/extra/figure_15_pairwise_win_tie_loss_mrr.png,Adds a complementary pairwise view using reciprocal-rank evidence.
+figure,results/figures/extra/figure_16_pairwise_delta_heatmap_ndcg10.png,Provides compact evidence of aggregate pairwise separation.
+figure,results/figures/extra/figure_17_pairwise_delta_heatmap_mrr.png,Complements the nDCG@10 delta view with MRR evidence.
+figure,results/figures/extra/figure_18_hybrid_vs_dense_scatter_ndcg10.png,Directly shows where the citation-aware reranker helps over dense retrieval.
+figure,results/figures/extra/figure_19_tfidf_vs_dense_scatter_ndcg10.png,Supports the discussion that dense does not uniformly beat sparse text.
+figure,results/figures/extra/figure_20_performance_by_train_profile_bin.png,Supports robustness analysis against profile sparsity.
+figure,results/figures/extra/figure_21_performance_by_valid_relevance_bin.png,Shows how relevance-set size changes evaluation behaviour.
+figure,results/figures/extra/figure_22_performance_by_candidate_count_bin.png,Adds evidence on ranking robustness as the search space grows.
+figure,results/figures/extra/figure_23_performance_by_heldout_year.png,Supports temporal robustness discussion on the frozen split.
+figure,results/figures/extra/figure_24_performance_by_proxy_history_year_span.png,Shows how broader user-history coverage affects model performance.
+figure,results/figures/extra/figure_25_hybrid_top10_promotions_histogram.png,Provides interpretable evidence for the reranker's practical value.
+figure,results/figures/extra/figure_26_hybrid_rank_change_distribution.png,Shows that the reranker materially reorders dense retrieval outputs.
+figure,results/figures/extra/figure_27_hybrid_feature_activation_rates.png,Helps explain which temporally safe citation signals are actually present.
+figure,results/figures/extra/figure_28_hybrid_feature_gain_scatter.png,Supports interpretation of when citation-aware reranking helps.
+figure,results/figures/extra/figure_29_hybrid_promotions_by_feature_type.png,Provides concrete evidence about what kinds of items the reranker promotes.
+figure,results/figures/extra/figure_30_instance_count_flow.png,Provides a concise experimental context figure for methodology/results recap.
+figure,results/figures/extra/figure_31_train_profile_size_distribution.png,Grounds interpretation of user-profile sparsity.
+figure,results/figures/extra/figure_32_valid_relevance_count_distribution.png,Helps contextualise metric sensitivity to relevance-set size.
+figure,results/figures/extra/figure_33_candidate_count_distribution.png,Documents the ranking search-space size used for fair model comparison.
+figure,results/figures/extra/figure_35_significance_test_summary.png,Supports claims about which pairwise differences are statistically credible.
+figure,results/figures/extra/figure_7_per_instance_mrr_distribution.png,Supports discussion of ranking consistency beyond aggregate MRR means.
+figure,results/figures/extra/figure_8_per_instance_precision10_distribution.png,Shows how often each model retrieves relevant papers in the top ten.
+figure,results/figures/extra/figure_9_per_instance_recall10_distribution.png,Supports interpretation of deeper retrieval coverage.
+frozen_dataset,results/tables/openalex_temporal_eval_v1_frozen_instances.csv,Frozen split instances used by all four models.
+frozen_dataset,results/tables/openalex_temporal_eval_v1_frozen_summary.json,Frozen temporal evaluation dataset summary and exclusion accounting.
+results_package,results/final/final_model_metrics.csv,Consolidated aggregate model metrics used in final reporting.
+results_package,results/final/paired_model_tests.csv,Saved paired significance tests on per-instance nDCG@10.
+results_package,results/final/per_instance_model_comparison.csv,Per-instance comparison across the four models.
+results_package,results/final/per_instance_win_loss_summary.csv,Pairwise per-instance win/tie/loss summary across models.
+table,results/final/extra/appendix_table_10_hybrid_feature_diagnostics_expanded.csv,Provides interpretable evidence for why the reranker changed rankings.
+table,results/final/extra/appendix_table_11_significance_tests_full.csv,Supports evidence-driven claims about pairwise differences.
+table,results/final/extra/appendix_table_1_full_model_metrics.csv,Provides a clean appendix copy of the final headline numbers.
+table,results/final/extra/appendix_table_2_full_model_metrics.md,Convenient for dissertation drafting and appendix inclusion.
+table,results/final/extra/appendix_table_3_per_instance_best_model_counts.csv,Adds per-instance interpretation alongside aggregate means.
+table,results/final/extra/appendix_table_4_pairwise_win_tie_loss_ndcg10.csv,Provides concrete pairwise evidence behind the model ordering.
+table,results/final/extra/appendix_table_5_pairwise_win_tie_loss_mrr.csv,Provides complementary pairwise evidence using reciprocal rank.
+table,results/final/extra/appendix_table_6_subgroup_performance_train_profile_bins.csv,Supports sparsity and fairness discussion.
+table,results/final/extra/appendix_table_7_subgroup_performance_relevance_bins.csv,Supports interpretation of metric behaviour across relevance densities.
+table,results/final/extra/appendix_table_8_subgroup_performance_candidate_bins.csv,Documents robustness as the recommendation search space changes.
+table,results/final/extra/appendix_table_9_subgroup_performance_heldout_year.csv,Adds temporal robustness evidence for the frozen split.

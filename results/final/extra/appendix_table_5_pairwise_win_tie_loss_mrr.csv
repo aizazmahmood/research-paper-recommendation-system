@@ -1,0 +1,7 @@
+metric_name,model_a,model_b,model_a_wins,model_b_wins,ties,mean_delta_a_minus_b,median_delta_a_minus_b,model_a_name,model_b_name
+mrr,popularity,tfidf,88,169,1,-0.1427719418604651,-0.0175085,Popularity,TF-IDF
+mrr,popularity,dense_semantic,87,166,5,-0.134531007751938,-0.0235575,Popularity,Dense Semantic
+mrr,popularity,hybrid_citation_reranker,84,171,3,-0.1732911899224806,-0.026818,Popularity,Hybrid Citation-Aware
+mrr,tfidf,dense_semantic,101,141,16,0.0082409341085271,-0.001044,TF-IDF,Dense Semantic
+mrr,tfidf,hybrid_citation_reranker,85,152,21,-0.0305192480620155,-0.0041955,TF-IDF,Hybrid Citation-Aware
+mrr,dense_semantic,hybrid_citation_reranker,94,83,81,-0.0387601821705426,0.0,Dense Semantic,Hybrid Citation-Aware

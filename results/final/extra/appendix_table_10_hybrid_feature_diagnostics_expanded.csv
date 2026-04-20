@@ -1,0 +1,8 @@
+feature_name,mean_value,median_value,activation_rate,promoted_item_count_with_feature,promoted_item_rate_with_feature,instances_with_positive_gain_and_feature_active,instances_with_negative_gain_and_feature_active
+candidate_in_history_references,0.24031007751937986,0.0,0.24031007751937986,316,0.7085201793721974,60,21
+candidate_history_reference_frequency,0.26705426356589146,0.0,0.24031007751937986,316,0.7085201793721974,60,21
+candidate_references_history_overlap_count,14.297674418604652,11.0,0.9465116279069767,444,0.9955156950672646,65,31
+candidate_references_history_overlap_jaccard,0.04433116175268065,0.033210332103321034,0.9465116279069767,444,0.9955156950672646,65,31
+candidate_cites_training_work,0.11627906976744186,0.0,0.11627906976744186,66,0.14798206278026907,48,17
+summary_total_promoted_items,,,,446,,65,31
+summary_instances_with_top10_change,7.686046511627907,8.0,1.0,50,0.17829457364341086,65,31

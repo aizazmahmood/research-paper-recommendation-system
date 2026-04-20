@@ -1,0 +1,5 @@
+model_key,model_name,valid_instance_count,rerank_depth,precision_at_5,precision_at_10,recall_at_5,recall_at_10,ndcg_at_5,ndcg_at_10,mrr
+popularity,Popularity,258,,0.0202,0.0229,0.0252,0.0555,0.0199,0.0329,0.0625
+tfidf,TF-IDF,258,,0.0783,0.0628,0.0908,0.1382,0.1118,0.1228,0.2052
+dense_semantic,Dense Semantic,258,,0.076,0.069,0.0878,0.1445,0.1074,0.1232,0.197
+hybrid_citation_reranker,Hybrid Citation-Aware,258,100.0,0.1016,0.0814,0.1317,0.1845,0.1439,0.1557,0.2358
